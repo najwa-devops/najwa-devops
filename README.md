@@ -20,7 +20,7 @@ Je construis des solutions à partir de problèmes métier concrets. Mon travail
 | [Déploiement Odoo 16 sur Azure](https://github.com/najwa-devops/pfa-odoo16-deployment) | Conteneurisation, CI/CD et supervision | Docker, Azure, Python |
 | [Invoice Reader — backend](https://github.com/najwa-devops/global_back) et [frontend](https://github.com/najwa-devops/global_front) | Application web avec séparation API/interface | Spring Boot, Next.js |
 | [Drift Sentinel](https://github.com/najwa-devops/drift-sentinel) | Plateforme de suivi de dérive de données | MLOps, Shell |
-| [Commercial avec gestion des dossiers](https://github.com/najwa-devops/commercial-avec-gestion-dossiers) | Projet mené de la réunion client aux tests : gestion de dossiers, facturation et trésorerie | PHP, MySQL, MVC |
+| Commercial avec gestion des dossiers (privé) | Projet mené de la réunion client aux tests : gestion de dossiers, facturation et trésorerie ; accès sur demande | PHP, MySQL, MVC |
 
 > Le projet commercial est actuellement **privé**. Je peux en donner l’accès à un recruteur sur demande.
 
