@@ -32,6 +32,7 @@ Je recherche un **CDI junior en développement logiciel** à Rabat, Salé, Téma
 | Projet | Problème traité et contribution | Technologies |
 | --- | --- | --- |
 | **Commercial avec gestion des dossiers** · dépôt privé | Projet en cours, mené de la réunion client aux tests : analyse des besoins, architecture MVC, dossiers de transit, facturation et trésorerie. Accès sur demande. | PHP, MySQL, MVC |
+| **EVOLEO RH — pointage et gestion du personnel** · dépôt privé | Application de suivi des présences, congés, absences et attestations, avec synchronisation des terminaux Hikvision. Captures des pages publiques et accès au code sur demande. | PHP, MySQL, JavaScript |
 | [Scan Document — backend](https://github.com/najwa-devops/global_back) et [frontend](https://github.com/najwa-devops/global_front) | Plateforme de traitement documentaire et d’automatisation comptable par OCR, réalisée dans le cadre de mon projet de fin d’études chez EVOLEO. | Java, Spring Boot, Next.js, TypeScript, MariaDB |
 
 ### Intelligence artificielle et données
