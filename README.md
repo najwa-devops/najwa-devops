@@ -3,7 +3,7 @@
     <td width="190" valign="top"><img src="assets/najwa-ourbat.png" width="175" alt="Portrait de Najwa Ourbat"></td>
     <td valign="top">
       <h1>Najwa Ourbat</h1>
-      <p><strong>Ingénieure d’État en Réseaux, Systèmes et Services Programmables · Analyste développeuse · Doctorante en génie logiciel et IA</strong></p>
+      <p><strong>Ingénieure logiciel · Développement full-stack · Analyse fonctionnelle</strong></p>
       <p>Je transforme les besoins métier en applications : cadrage avec le client, conception, développement, tests et mise en service.</p>
       <p><a href="https://www.linkedin.com/in/najwa-ourbat-541609311">LinkedIn</a> · <a href="mailto:ourbatnajwa@gmail.com">E-mail</a> · <a href="https://github.com/najwa-devops?tab=repositories">Projets GitHub</a></p>
     </td>
@@ -14,7 +14,7 @@
 
 Ingénieure d’État diplômée de l’**ENSA Marrakech**, je travaille à l’intersection de l’analyse fonctionnelle, du développement logiciel et de l’exploitation des applications. Chez **EVOLEO**, je participe à des projets de dématérialisation, d’automatisation comptable et d’intégration d’outils métier. Je mène également un doctorat consacré à la fiabilité de l’évolution logicielle pilotée par des agents autonomes.
 
-Je recherche des projets où je peux associer compréhension du besoin, conception technique et livraison d’une solution concrète.
+Je recherche un **CDI junior en développement logiciel** à Rabat, Salé, Témara ou Mohammédia, où je peux associer compréhension du besoin, conception technique et livraison d’une solution concrète.
 
 ## Formation et recherche
 
@@ -31,7 +31,7 @@ Je recherche des projets où je peux associer compréhension du besoin, concepti
 
 | Projet | Problème traité et contribution | Technologies |
 | --- | --- | --- |
-| **Commercial avec gestion des dossiers** · dépôt privé | Projet mené de la réunion client aux tests : analyse des besoins, architecture MVC, dossiers de transit, facturation et trésorerie. Accès sur demande. | PHP, MySQL, MVC |
+| **Commercial avec gestion des dossiers** · dépôt privé | Projet en cours, mené de la réunion client aux tests : analyse des besoins, architecture MVC, dossiers de transit, facturation et trésorerie. Accès sur demande. | PHP, MySQL, MVC |
 | [Scan Document — backend](https://github.com/najwa-devops/global_back) et [frontend](https://github.com/najwa-devops/global_front) | Plateforme de traitement documentaire et d’automatisation comptable par OCR, réalisée dans le cadre de mon projet de fin d’études chez EVOLEO. | Java, Spring Boot, Next.js, TypeScript, MariaDB |
 
 ### Intelligence artificielle et données
