@@ -1,42 +1,69 @@
-# Bonjour, je suis Najwa Ourbat 👋
+<table>
+  <tr>
+    <td width="190" valign="top"><img src="assets/najwa-ourbat.png" width="175" alt="Portrait de Najwa Ourbat"></td>
+    <td valign="top">
+      <h1>Najwa Ourbat</h1>
+      <p><strong>Ingénieure d’État en systèmes d’information · Analyste développeuse · Doctorante en génie logiciel et IA</strong></p>
+      <p>Je transforme les besoins métier en applications : cadrage avec le client, conception, développement, tests et mise en service.</p>
+      <p><a href="https://www.linkedin.com/in/najwa-ourbat-541609311">LinkedIn</a> · <a href="mailto:ourbatnajwa@gmail.com">E-mail</a> · <a href="https://github.com/najwa-devops?tab=repositories">Projets GitHub</a></p>
+    </td>
+  </tr>
+</table>
 
-**Analyse des besoins · Développement d’applications · DevOps**
+## Profil
 
-Je construis des solutions à partir de problèmes métier concrets. Mon travail commence par l’échange avec les utilisateurs et la clarification des besoins, puis passe par la conception, le développement, les tests et la mise en service.
+Ingénieure d’État diplômée de l’**ENSA Marrakech**, je travaille à l’intersection de l’analyse fonctionnelle, du développement logiciel et de l’exploitation des applications. Chez **EVOLEO**, je participe à des projets de dématérialisation, d’automatisation comptable et d’intégration d’outils métier. Je mène également un doctorat consacré à la fiabilité de l’évolution logicielle pilotée par des agents autonomes.
 
-[LinkedIn](https://www.linkedin.com/in/najwa-ourbat-541609311) · [E-mail](mailto:ourbatnajwa@gmail.com) · [Mes dépôts](https://github.com/najwa-devops?tab=repositories)
+Je recherche des projets où je peux associer compréhension du besoin, conception technique et livraison d’une solution concrète.
 
-## Ce que j’apporte à un projet
+## Formation et recherche
 
-- **Analyse et cadrage :** réunions client, compréhension des processus, traduction des besoins en fonctionnalités et parcours utilisateurs.
-- **Développement :** PHP, Java, TypeScript, SQL, architecture MVC, API et interfaces web.
-- **Livraison et exploitation :** Docker, Docker Compose, GitHub Actions, Portainer, Prometheus et Grafana.
-- **Qualité :** tests, documentation, contrôle d’accès et suivi des changements.
-
-## Projets à découvrir
-
-| Projet | Ce qu’il montre | Technologies |
+| Parcours | Établissement | Période |
 | --- | --- | --- |
-| [Déploiement Odoo 16 sur Azure](https://github.com/najwa-devops/pfa-odoo16-deployment) | Conteneurisation, CI/CD et supervision | Docker, Azure, Python |
-| [Invoice Reader — backend](https://github.com/najwa-devops/global_back) et [frontend](https://github.com/najwa-devops/global_front) | Application web avec séparation API/interface | Spring Boot, Next.js |
-| [Drift Sentinel](https://github.com/najwa-devops/drift-sentinel) | Plateforme de suivi de dérive de données | MLOps, Shell |
-| Commercial avec gestion des dossiers (privé) | Projet mené de la réunion client aux tests : gestion de dossiers, facturation et trésorerie ; accès sur demande | PHP, MySQL, MVC |
+| **Doctorat**, première année — IA, génie logiciel et systèmes informatiques | FST Marrakech, Université Cadi Ayyad | Depuis 2026 |
+| **Diplôme d’Ingénieur d’État** en Réseaux, Systèmes et Services Programmables (RSSP), mention Bien | ENSA Marrakech, Université Cadi Ayyad | Obtenu en juin 2026 |
 
-> Le projet commercial est actuellement **privé**. Je peux en donner l’accès à un recruteur sur demande.
+**Sujet de thèse :** « De la dette de vérification au point de non-retour : dynamiques de dégradation cumulative dans l’évolution logicielle pilotée par agents autonomes ».
 
-## Petits projets techniques
+## Projets sélectionnés
 
-- [Log Insight CLI](https://github.com/najwa-devops/log-insight-cli) : analyser un journal applicatif, obtenir des indicateurs et détecter les erreurs récurrentes.
-- [Requirements Tracker](https://github.com/najwa-devops/requirements-tracker) : transformer des besoins en éléments suivables, avec priorités et critères d’acceptation.
+### Applications métier et ingénierie logicielle
 
-Ces projets sont des démonstrations ciblées : chacun possède un README, des exemples et des tests. Leurs commits reflètent les étapes réelles de création.
+| Projet | Problème traité et contribution | Technologies |
+| --- | --- | --- |
+| **Commercial avec gestion des dossiers** · dépôt privé | Projet mené de la réunion client aux tests : analyse des besoins, architecture MVC, dossiers de transit, facturation et trésorerie. Accès sur demande. | PHP, MySQL, MVC |
+| [Scan Document — backend](https://github.com/najwa-devops/global_back) et [frontend](https://github.com/najwa-devops/global_front) | Plateforme de traitement documentaire et d’automatisation comptable par OCR, réalisée dans le cadre de mon projet de fin d’études chez EVOLEO. | Java, Spring Boot, Next.js, TypeScript, MariaDB |
 
-## Ma méthode
+### Intelligence artificielle et données
 
-```text
-Écouter → analyser → concevoir → développer → tester → documenter → améliorer
-```
+| Projet | Problème traité et contribution | Technologies |
+| --- | --- | --- |
+| [Prédiction de la consommation énergétique](https://github.com/najwa-devops/energy-consumption-prediction) | Exploration de données de bâtiments et comparaison de modèles de régression. Le dépôt contient les notebooks et les résultats, sans les données volumineuses. | Python, pandas, scikit-learn, XGBoost |
+| [Détection du port du casque](https://fr.linkedin.com/posts/najwa-ourbat-541609311_surveillancerouti%C3%A8re-visionparordinateur-activity-7404875201974562816-IcTx) | Projet académique de groupe : chaîne de vision par ordinateur et IoT pour détecter le port du casque, publier les événements et suivre les indicateurs. Présentation sur LinkedIn ; pas de dépôt de code public associé. | YOLOv8, PyTorch, MQTT, Node-RED, SQLite |
+| [Drift Sentinel](https://github.com/najwa-devops/drift-sentinel) | Plateforme consacrée à la détection de dérive des données et des modèles. | MLOps |
 
-Je m’intéresse particulièrement aux postes où l’analyse fonctionnelle et le développement se rencontrent : comprendre le besoin, proposer une solution claire et en assumer la réalisation technique.
+### Cloud et DevOps
 
-**Échangeons :** [LinkedIn](https://www.linkedin.com/in/najwa-ourbat-541609311) ou [ourbatnajwa@gmail.com](mailto:ourbatnajwa@gmail.com).
+| Projet | Problème traité et contribution | Technologies |
+| --- | --- | --- |
+| [Déploiement d’Odoo 16 sur Azure](https://github.com/najwa-devops/pfa-odoo16-deployment) | Déploiement conteneurisé, automatisation CI/CD et supervision d’une application ERP. | Azure, Docker Compose, GitHub Actions, Prometheus, Grafana |
+
+## Compétences
+
+| Domaine | Outils et pratiques |
+| --- | --- |
+| **Analyse et conception** | Recueil des besoins, cahier des charges, modélisation, architecture MVC, validation fonctionnelle |
+| **Développement** | PHP, Java, Python, TypeScript, JavaScript, C#, API REST, Spring Boot, Next.js |
+| **Données et IA** | MySQL, MariaDB, PostgreSQL, SQLite, OCR, scikit-learn, YOLOv8, PyTorch |
+| **DevOps et supervision** | Docker, Docker Compose, GitHub Actions, Azure, GCP/GKE, Prometheus, Grafana, Portainer |
+
+## Autres démonstrations de code
+
+- [Log Insight CLI](https://github.com/najwa-devops/log-insight-cli) — analyser des journaux applicatifs et repérer les erreurs récurrentes.
+- [Requirements Tracker](https://github.com/najwa-devops/requirements-tracker) — suivre les besoins, leurs priorités et leurs critères d’acceptation.
+
+Ces deux dépôts sont de petits exercices ciblés. Les projets sélectionnés plus haut représentent les travaux métier et académiques à explorer en priorité.
+
+---
+
+**Contact :** [LinkedIn](https://www.linkedin.com/in/najwa-ourbat-541609311) · [ourbatnajwa@gmail.com](mailto:ourbatnajwa@gmail.com)
