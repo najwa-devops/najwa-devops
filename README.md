@@ -3,7 +3,7 @@
     <td width="190" valign="top"><img src="assets/najwa-ourbat.png" width="175" alt="Portrait de Najwa Ourbat"></td>
     <td valign="top">
       <h1>Najwa Ourbat</h1>
-      <p><strong>Ingénieure d’État en systèmes d’information · Analyste développeuse · Doctorante en génie logiciel et IA</strong></p>
+      <p><strong>Ingénieure d’État en Réseaux, Systèmes et Services Programmables · Analyste développeuse · Doctorante en génie logiciel et IA</strong></p>
       <p>Je transforme les besoins métier en applications : cadrage avec le client, conception, développement, tests et mise en service.</p>
       <p><a href="https://www.linkedin.com/in/najwa-ourbat-541609311">LinkedIn</a> · <a href="mailto:ourbatnajwa@gmail.com">E-mail</a> · <a href="https://github.com/najwa-devops?tab=repositories">Projets GitHub</a></p>
     </td>
